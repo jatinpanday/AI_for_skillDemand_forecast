@@ -1,575 +1,575 @@
 job-post-day,skill,count
-2025-08-12,ANgular,1
-2025-08-12,API,1
-2025-08-12,Agent-based AI,1
-2025-08-12,AngularJS,1
-2025-08-12,Angularjs,1
-2025-08-12,Basic,1
-2025-08-12,CI/Cd,1
-2025-08-12,CSS,1
-2025-08-12,Cloud computing,1
-2025-08-12,Construction,1
-2025-08-12,Construction management,1
-2025-08-12,Construction project management,1
-2025-08-12,Consulting,1
-2025-08-12,Cs,1
-2025-08-12,Data Scientist,1
-2025-08-12,Data management,1
-2025-08-12,Development,2
-2025-08-12,Ember.Js,1
-2025-08-12,Focus,1
-2025-08-12,Front,2
-2025-08-12,Front End,1
-2025-08-12,Front End Developer,1
-2025-08-12,Front end,1
-2025-08-12,Frontend Development,1
-2025-08-12,Graphql,1
-2025-08-12,HTML,2
-2025-08-12,Html/Css,1
-2025-08-12,JavaScript,1
-2025-08-12,Javascript,2
-2025-08-12,LLMs,1
-2025-08-12,LangChain/AutoGen,1
-2025-08-12,MLOps,1
-2025-08-12,Monitoring,1
-2025-08-12,Nextjs,1
-2025-08-12,Ngrx,1
-2025-08-12,Node.Js,1
-2025-08-12,NodeJS,1
-2025-08-12,Project delivery,1
-2025-08-12,Project management,1
-2025-08-12,Project management consultancy,1
-2025-08-12,Prompt Engineering,1
-2025-08-12,PyTorch/TensorFlow,1
-2025-08-12,Python,1
-2025-08-12,React.Js,2
-2025-08-12,ReactJS,1
-2025-08-12,Redux,1
-2025-08-12,Requirejs,1
-2025-08-12,Responsible AI,1
-2025-08-12,Rest,2
-2025-08-12,Rest Api Development,1
-2025-08-12,Ruby,1
-2025-08-12,Rxjs,1
-2025-08-12,SEO,1
-2025-08-12,Software,1
-2025-08-12,Software engineering,2
-2025-08-12,Supply chain,1
-2025-08-12,TDD,1
-2025-08-12,UI Development,1
-2025-08-12,agile,2
-2025-08-12,atdd,2
-2025-08-12,bootstrap,1
-2025-08-12,c#,4
-2025-08-12,c++,7
-2025-08-12,css,8
-2025-08-12,design patterns,2
-2025-08-12,full stack,1
-2025-08-12,html,5
-2025-08-12,html5,1
-2025-08-12,java,5
-2025-08-12,javascript,6
-2025-08-12,js,1
-2025-08-12,problem solving,1
-2025-08-12,qt,2
-2025-08-12,react js,1
-2025-08-12,software development,2
-2025-08-12,software engineering,4
-2025-08-12,spring,5
-2025-08-12,tdd,2
-2025-08-12,web development,1
-2025-08-19,.Net,1
-2025-08-19,.net,2
-2025-08-19,.net core,1
-2025-08-19,AI Modeling,1
-2025-08-19,ASP.Net,1
-2025-08-19,Agile,1
-2025-08-19,Agile methodology,1
-2025-08-19,Ai Algorithms,1
-2025-08-19,Analyst,1
-2025-08-19,Analytics,1
-2025-08-19,Angular,2
-2025-08-19,Architecture,1
-2025-08-19,Artificial Intelligence,1
-2025-08-19,Assurance,1
-2025-08-19,Automation,2
-2025-08-19,BPO,1
-2025-08-19,Backend,1
-2025-08-19,C#,1
-2025-08-19,C++,1
-2025-08-19,Classic ASP,1
-2025-08-19,Coding,2
-2025-08-19,Data Science,1
-2025-08-19,Data processing,1
-2025-08-19,Data structures,1
-2025-08-19,Database design,1
-2025-08-19,Debugging,1
-2025-08-19,Deployment,1
-2025-08-19,Focus,1
-2025-08-19,Front end,2
-2025-08-19,Frontend Development,1
-2025-08-19,GIT Lab,1
-2025-08-19,Gaming,1
-2025-08-19,Generative Ai,1
-2025-08-19,Git,1
-2025-08-19,Graphql,1
-2025-08-19,HTML,1
-2025-08-19,Integration testing,1
-2025-08-19,Javascript,6
-2025-08-19,Json,1
-2025-08-19,Karma,1
-2025-08-19,Machine learning,2
-2025-08-19,Manager Quality Assurance,2
-2025-08-19,NodeJs,1
-2025-08-19,Object oriented programming,1
-2025-08-19,Outsourcing,1
-2025-08-19,PDF,1
-2025-08-19,PL Sql,1
-2025-08-19,Performance testing,1
-2025-08-19,Playwright,1
-2025-08-19,Postgresql,1
-2025-08-19,Programming,2
-2025-08-19,Project management,1
-2025-08-19,Python,1
-2025-08-19,React,1
-2025-08-19,React.Js,1
-2025-08-19,Redux,1
-2025-08-19,SASS,1
-2025-08-19,SQL Queries,1
-2025-08-19,SQL server,1
-2025-08-19,Selenium,1
-2025-08-19,Statistical Modeling,1
-2025-08-19,Statistical modeling,1
-2025-08-19,System design,1
-2025-08-19,Testing tools,1
-2025-08-19,Troubleshooting,1
-2025-08-19,Version control,2
-2025-08-19,Vue,1
-2025-08-19,Web technologies,1
-2025-08-19,ai applications,1
-2025-08-19,algorithms,2
-2025-08-19,asp,1
-2025-08-19,asp.net core,1
-2025-08-19,asp.net mvc,1
-2025-08-19,aws cloud,1
-2025-08-19,azure devops,2
-2025-08-19,c,1
-2025-08-19,c#,7
-2025-08-19,c++,2
-2025-08-19,ci/cd,1
-2025-08-19,cloud platforms,1
-2025-08-19,containerization,1
-2025-08-19,continuous integration,4
-2025-08-19,css,7
-2025-08-19,data science,2
-2025-08-19,data structures,2
-2025-08-19,design patterns,3
-2025-08-19,docker,1
-2025-08-19,elastic search,1
-2025-08-19,erp,1
-2025-08-19,github,1
-2025-08-19,hibernate,1
-2025-08-19,html,2
-2025-08-19,information technology,1
-2025-08-19,java,2
-2025-08-19,javascript,1
-2025-08-19,jpa,1
-2025-08-19,jquery,1
-2025-08-19,kubernetes,3
-2025-08-19,linux administration,1
-2025-08-19,logstash,1
-2025-08-19,mvc,1
-2025-08-19,nextjs,2
-2025-08-19,operational support,1
-2025-08-19,performance management system,1
-2025-08-19,plsql,1
-2025-08-19,product life cycle,1
-2025-08-19,python,2
-2025-08-19,rdbms,1
-2025-08-19,react query,1
-2025-08-19,react.js,1
-2025-08-19,redux,1
-2025-08-19,relational databases,1
-2025-08-19,rest,4
-2025-08-19,scrum,1
-2025-08-19,software development,1
-2025-08-19,software quality,1
-2025-08-19,spring,1
-2025-08-19,spring boot,1
-2025-08-19,sql,1
-2025-08-19,sql server,2
-2025-08-19,telecom oss,1
-2025-08-19,tmf,1
-2025-08-19,troubleshooting,2
-2025-08-19,unit testing,2
-2025-08-19,unit testing framework,1
-2025-08-19,version control,1
-2025-08-19,vite,1
-2025-08-19,web application,1
-2025-08-26,.Net,1
-2025-08-26,.Net Core,1
-2025-08-26,API,1
-2025-08-26,Agile,2
-2025-08-26,Analytical,2
-2025-08-26,Api Integration,1
-2025-08-26,Architecture,2
-2025-08-26,Automation,3
-2025-08-26,C#,1
-2025-08-26,Code Review,1
-2025-08-26,Coding,1
-2025-08-26,Computer science,1
-2025-08-26,Data analysis,1
-2025-08-26,Data management,1
-2025-08-26,Data mining,1
-2025-08-26,Debugging,2
-2025-08-26,Design Patterns,1
-2025-08-26,Development,1
-2025-08-26,Development Manager,1
-2025-08-26,Docker,1
-2025-08-26,Fabrication,1
-2025-08-26,Flex,2
-2025-08-26,Front end,3
-2025-08-26,Fullstack Development,1
-2025-08-26,GIT,2
-2025-08-26,Github,1
-2025-08-26,Golang,1
-2025-08-26,HTML,2
-2025-08-26,Hibernate,1
-2025-08-26,Instrumentation,1
-2025-08-26,Integration,1
-2025-08-26,JSON,2
-2025-08-26,Java,3
-2025-08-26,Javascript,12
-2025-08-26,LDAP,1
-2025-08-26,Linux,1
-2025-08-26,Machine learning,2
-2025-08-26,Mern,1
-2025-08-26,MongoDB,1
-2025-08-26,NoSQL,1
-2025-08-26,OOPS,1
-2025-08-26,Open source,1
-2025-08-26,Oracle,1
-2025-08-26,Order management,1
-2025-08-26,PLSQL,1
-2025-08-26,Performance tuning,1
-2025-08-26,Petrochemical,1
-2025-08-26,Pharma,1
-2025-08-26,Postgresql,2
-2025-08-26,Product management,1
-2025-08-26,Python,2
-2025-08-26,RESTful API,1
-2025-08-26,Rest,1
-2025-08-26,SQL,1
-2025-08-26,SQL Server,1
-2025-08-26,SQLite,1
-2025-08-26,Semiconductor,1
-2025-08-26,Shell scripting,1
-2025-08-26,Software design,1
-2025-08-26,Spring,1
-2025-08-26,Spring Boot,1
-2025-08-26,Test cases,1
-2025-08-26,Troubleshooting,1
-2025-08-26,Typescript,1
-2025-08-26,Unix,1
-2025-08-26,Version Control System,1
-2025-08-26,Version control,2
-2025-08-26,Web Application,1
-2025-08-26,Web development,1
-2025-08-26,Webservices,1
-2025-08-26,algorithms,1
-2025-08-26,aws,4
-2025-08-26,backbone.js,1
-2025-08-26,c,1
-2025-08-26,c#,2
-2025-08-26,c++,4
-2025-08-26,cad,1
-2025-08-26,cae,1
-2025-08-26,ci/cd,3
-2025-08-26,continuous integration,5
-2025-08-26,css,10
-2025-08-26,data analysis,1
-2025-08-26,data structures,1
-2025-08-26,data warehousing,1
-2025-08-26,embedded systems,1
-2025-08-26,engineering,1
-2025-08-26,etl process,1
-2025-08-26,fea,1
-2025-08-26,frontend development,3
-2025-08-26,git,1
-2025-08-26,github,1
-2025-08-26,glue,1
-2025-08-26,html,1
-2025-08-26,hydrology,1
-2025-08-26,iconic,1
-2025-08-26,impact analysis,1
-2025-08-26,integration testing,1
-2025-08-26,interpersonal skills,1
-2025-08-26,jQuery,3
-2025-08-26,java,1
-2025-08-26,javascript,3
-2025-08-26,jquery,1
-2025-08-26,kubernetes,4
-2025-08-26,languages,1
-2025-08-26,laravel,2
-2025-08-26,linux,1
-2025-08-26,microsoft,1
-2025-08-26,mis,1
-2025-08-26,mongodb,1
-2025-08-26,object oriented programming,1
-2025-08-26,partitioning,1
-2025-08-26,pfmea,1
-2025-08-26,php,3
-2025-08-26,php programming,1
-2025-08-26,python,5
-2025-08-26,quality assurance,1
-2025-08-26,react.js,2
-2025-08-26,redux,2
-2025-08-26,regulatory reporting,1
-2025-08-26,relational databases,1
-2025-08-26,requisition,1
-2025-08-26,rest,2
-2025-08-26,rhino,1
-2025-08-26,sdlc,2
-2025-08-26,shell scripting,1
-2025-08-26,simulation,1
-2025-08-26,six sigma,1
-2025-08-26,software design,1
-2025-08-26,software engineering,1
-2025-08-26,software testing,2
-2025-08-26,spring,1
-2025-08-26,sql,3
-2025-08-26,sql queries,1
-2025-08-26,ssl,1
-2025-08-26,sybase,1
-2025-08-26,system testing,1
-2025-08-26,unit testing,2
-2025-08-26,vhdl,1
-2025-08-26,visio,2
-2025-08-26,web application,1
-2025-08-27,Automation,1
-2025-08-27,Coding,1
-2025-08-27,Docker,1
-2025-08-27,HTML,1
-2025-08-27,Java,1
-2025-08-27,Javascript,1
-2025-08-27,Kafka,1
-2025-08-27,Kubernetes,1
-2025-08-27,NoSQL,1
-2025-08-27,Node.Js,1
-2025-08-27,Python,1
-2025-08-27,Redis,1
-2025-08-27,Ruby Rails,1
-2025-08-27,Software design,1
-2025-08-27,TDD,1
-2025-08-27,Testing tools,1
-2025-08-28,Architecture,1
-2025-08-28,CVS,1
-2025-08-28,Career development,1
-2025-08-28,Computer science,1
-2025-08-28,IT services,1
-2025-08-28,IT support,1
-2025-08-28,Javascript,2
-2025-08-28,Manufacturing execution system,1
-2025-08-28,Production control,1
-2025-08-28,Quality standards,1
-2025-08-28,SAN,1
-2025-08-28,SDK,1
-2025-08-28,Supervision,1
-2025-08-28,Ticketing,1
-2025-08-28,Wellness,1
-2025-08-28,algorithms,3
-2025-08-28,application development,1
-2025-08-28,artificial intelligence,1
-2025-08-28,bootstrap,1
-2025-08-28,c,1
-2025-08-28,c#,2
-2025-08-28,c++,3
-2025-08-28,continuous integration,1
-2025-08-28,css,6
-2025-08-28,data lake,1
-2025-08-28,data structures,2
-2025-08-28,engineering,1
-2025-08-28,erp,1
-2025-08-28,etl,1
-2025-08-28,hive,1
-2025-08-28,html,1
-2025-08-28,j2ee,1
-2025-08-28,java,3
-2025-08-28,javascript,2
-2025-08-28,kubernetes,1
-2025-08-28,machine learning,1
-2025-08-28,production,1
-2025-08-28,python,5
-2025-08-28,pytorch,1
-2025-08-28,react.js,1
-2025-08-28,redux,1
-2025-08-28,rest,1
-2025-08-28,schema,1
-2025-08-28,software development,1
-2025-08-28,spring boot,1
-2025-08-28,spring mvc,1
-2025-08-28,sql,1
-2025-08-28,tensorflow,1
-2025-08-28,troubleshooting,1
-2025-08-28,ui development,1
-2025-08-28,vue.js,1
-2025-08-28,web services,1
-2025-08-28,wordpress,1
-2025-08-29,Artificial Intelligence,1
-2025-08-29,Azure Cloud,1
-2025-08-29,Data,1
-2025-08-29,Data Science,1
-2025-08-29,Data Visualization,1
-2025-08-29,Machine Learning Algorithms,1
-2025-08-29,Natural Language Processing,1
-2025-08-29,Tensorflow,1
-2025-08-29,ansible,2
-2025-08-29,c#,1
-2025-08-29,continuous integration,1
-2025-08-29,css,2
-2025-08-29,docker,1
-2025-08-29,html,1
-2025-08-29,itil framework,1
-2025-08-29,javascript,1
-2025-08-29,kubernetes,2
-2025-08-29,linux internals,1
-2025-08-29,networking,1
-2025-08-29,puppet,1
-2025-08-29,python development,1
-2025-08-29,react.js,1
-2025-08-29,redhat openshift,1
-2025-08-29,rest,1
-2025-08-29,software engineering,1
-2025-08-29,system administration,1
-2025-08-29,troubleshooting,2
-2025-08-29,ts,1
-2025-08-30,AWS,1
-2025-08-30,Angular,1
-2025-08-30,Docker,1
-2025-08-30,Github,1
-2025-08-30,Javascript,1
-2025-08-30,MySQL,1
-2025-08-30,Postgresql,1
-2025-08-30,React.Js,1
-2025-08-30,algorithms,1
-2025-08-30,c++,1
-2025-08-30,container,1
-2025-08-30,css,1
-2025-08-30,golang,1
-2025-08-30,kubernetes,1
-2025-08-30,microsoft,1
-2025-08-30,storage,1
-2025-09-01,.net,1
-2025-09-01,.net core,1
-2025-09-01,AWS,1
-2025-09-01,Aws Cloud,1
-2025-09-01,Backend,1
-2025-09-01,Backend Development,1
-2025-09-01,CrewAI,1
-2025-09-01,Development,1
-2025-09-01,Eks,1
-2025-09-01,GenAI,1
-2025-09-01,JavaScript,1
-2025-09-01,LangChain,1
-2025-09-01,LangGraph,1
-2025-09-01,Languages,1
-2025-09-01,MERN Stack Development,1
-2025-09-01,Machine Learning,1
-2025-09-01,Modeling,1
-2025-09-01,Natural Language Processing,1
-2025-09-01,Node,1
+2025-08-17,ANgular,1
+2025-08-17,API,1
+2025-08-17,Agent-based AI,1
+2025-08-17,AngularJS,1
+2025-08-17,Angularjs,1
+2025-08-17,Basic,1
+2025-08-17,CI/Cd,1
+2025-08-17,CSS,1
+2025-08-17,Cloud computing,1
+2025-08-17,Construction,1
+2025-08-17,Construction management,1
+2025-08-17,Construction project management,1
+2025-08-17,Consulting,1
+2025-08-17,Cs,1
+2025-08-17,Data Scientist,1
+2025-08-17,Data management,1
+2025-08-17,Development,2
+2025-08-17,Ember.Js,1
+2025-08-17,Focus,1
+2025-08-17,Front,2
+2025-08-17,Front End,1
+2025-08-17,Front End Developer,1
+2025-08-17,Front end,1
+2025-08-17,Frontend Development,1
+2025-08-17,Graphql,1
+2025-08-17,HTML,2
+2025-08-17,Html/Css,1
+2025-08-17,JavaScript,1
+2025-08-17,Javascript,2
+2025-08-17,LLMs,1
+2025-08-17,LangChain/AutoGen,1
+2025-08-17,MLOps,1
+2025-08-17,Monitoring,1
+2025-08-17,Nextjs,1
+2025-08-17,Ngrx,1
+2025-08-17,Node.Js,1
+2025-08-17,NodeJS,1
+2025-08-17,Project delivery,1
+2025-08-17,Project management,1
+2025-08-17,Project management consultancy,1
+2025-08-17,Prompt Engineering,1
+2025-08-17,PyTorch/TensorFlow,1
+2025-08-17,Python,1
+2025-08-17,React.Js,2
+2025-08-17,ReactJS,1
+2025-08-17,Redux,1
+2025-08-17,Requirejs,1
+2025-08-17,Responsible AI,1
+2025-08-17,Rest,2
+2025-08-17,Rest Api Development,1
+2025-08-17,Ruby,1
+2025-08-17,Rxjs,1
+2025-08-17,SEO,1
+2025-08-17,Software,1
+2025-08-17,Software engineering,2
+2025-08-17,Supply chain,1
+2025-08-17,TDD,1
+2025-08-17,UI Development,1
+2025-08-17,agile,2
+2025-08-17,atdd,2
+2025-08-17,bootstrap,1
+2025-08-17,c#,4
+2025-08-17,c++,7
+2025-08-17,css,8
+2025-08-17,design patterns,2
+2025-08-17,full stack,1
+2025-08-17,html,5
+2025-08-17,html5,1
+2025-08-17,java,5
+2025-08-17,javascript,6
+2025-08-17,js,1
+2025-08-17,problem solving,1
+2025-08-17,qt,2
+2025-08-17,react js,1
+2025-08-17,software development,2
+2025-08-17,software engineering,4
+2025-08-17,spring,5
+2025-08-17,tdd,2
+2025-08-17,web development,1
+2025-08-24,.Net,1
+2025-08-24,.net,2
+2025-08-24,.net core,1
+2025-08-24,AI Modeling,1
+2025-08-24,ASP.Net,1
+2025-08-24,Agile,1
+2025-08-24,Agile methodology,1
+2025-08-24,Ai Algorithms,1
+2025-08-24,Analyst,1
+2025-08-24,Analytics,1
+2025-08-24,Angular,2
+2025-08-24,Architecture,1
+2025-08-24,Artificial Intelligence,1
+2025-08-24,Assurance,1
+2025-08-24,Automation,2
+2025-08-24,BPO,1
+2025-08-24,Backend,1
+2025-08-24,C#,1
+2025-08-24,C++,1
+2025-08-24,Classic ASP,1
+2025-08-24,Coding,2
+2025-08-24,Data Science,1
+2025-08-24,Data processing,1
+2025-08-24,Data structures,1
+2025-08-24,Database design,1
+2025-08-24,Debugging,1
+2025-08-24,Deployment,1
+2025-08-24,Focus,1
+2025-08-24,Front end,2
+2025-08-24,Frontend Development,1
+2025-08-24,GIT Lab,1
+2025-08-24,Gaming,1
+2025-08-24,Generative Ai,1
+2025-08-24,Git,1
+2025-08-24,Graphql,1
+2025-08-24,HTML,1
+2025-08-24,Integration testing,1
+2025-08-24,Javascript,6
+2025-08-24,Json,1
+2025-08-24,Karma,1
+2025-08-24,Machine learning,2
+2025-08-24,Manager Quality Assurance,2
+2025-08-24,NodeJs,1
+2025-08-24,Object oriented programming,1
+2025-08-24,Outsourcing,1
+2025-08-24,PDF,1
+2025-08-24,PL Sql,1
+2025-08-24,Performance testing,1
+2025-08-24,Playwright,1
+2025-08-24,Postgresql,1
+2025-08-24,Programming,2
+2025-08-24,Project management,1
+2025-08-24,Python,1
+2025-08-24,React,1
+2025-08-24,React.Js,1
+2025-08-24,Redux,1
+2025-08-24,SASS,1
+2025-08-24,SQL Queries,1
+2025-08-24,SQL server,1
+2025-08-24,Selenium,1
+2025-08-24,Statistical Modeling,1
+2025-08-24,Statistical modeling,1
+2025-08-24,System design,1
+2025-08-24,Testing tools,1
+2025-08-24,Troubleshooting,1
+2025-08-24,Version control,2
+2025-08-24,Vue,1
+2025-08-24,Web technologies,1
+2025-08-24,ai applications,1
+2025-08-24,algorithms,2
+2025-08-24,asp,1
+2025-08-24,asp.net core,1
+2025-08-24,asp.net mvc,1
+2025-08-24,aws cloud,1
+2025-08-24,azure devops,2
+2025-08-24,c,1
+2025-08-24,c#,7
+2025-08-24,c++,2
+2025-08-24,ci/cd,1
+2025-08-24,cloud platforms,1
+2025-08-24,containerization,1
+2025-08-24,continuous integration,4
+2025-08-24,css,7
+2025-08-24,data science,2
+2025-08-24,data structures,2
+2025-08-24,design patterns,3
+2025-08-24,docker,1
+2025-08-24,elastic search,1
+2025-08-24,erp,1
+2025-08-24,github,1
+2025-08-24,hibernate,1
+2025-08-24,html,2
+2025-08-24,information technology,1
+2025-08-24,java,2
+2025-08-24,javascript,1
+2025-08-24,jpa,1
+2025-08-24,jquery,1
+2025-08-24,kubernetes,3
+2025-08-24,linux administration,1
+2025-08-24,logstash,1
+2025-08-24,mvc,1
+2025-08-24,nextjs,2
+2025-08-24,operational support,1
+2025-08-24,performance management system,1
+2025-08-24,plsql,1
+2025-08-24,product life cycle,1
+2025-08-24,python,2
+2025-08-24,rdbms,1
+2025-08-24,react query,1
+2025-08-24,react.js,1
+2025-08-24,redux,1
+2025-08-24,relational databases,1
+2025-08-24,rest,4
+2025-08-24,scrum,1
+2025-08-24,software development,1
+2025-08-24,software quality,1
+2025-08-24,spring,1
+2025-08-24,spring boot,1
+2025-08-24,sql,1
+2025-08-24,sql server,2
+2025-08-24,telecom oss,1
+2025-08-24,tmf,1
+2025-08-24,troubleshooting,2
+2025-08-24,unit testing,2
+2025-08-24,unit testing framework,1
+2025-08-24,version control,1
+2025-08-24,vite,1
+2025-08-24,web application,1
+2025-08-31,.Net,1
+2025-08-31,.Net Core,1
+2025-08-31,API,1
+2025-08-31,Agile,2
+2025-08-31,Analytical,2
+2025-08-31,Api Integration,1
+2025-08-31,Architecture,2
+2025-08-31,Automation,3
+2025-08-31,C#,1
+2025-08-31,Code Review,1
+2025-08-31,Coding,1
+2025-08-31,Computer science,1
+2025-08-31,Data analysis,1
+2025-08-31,Data management,1
+2025-08-31,Data mining,1
+2025-08-31,Debugging,2
+2025-08-31,Design Patterns,1
+2025-08-31,Development,1
+2025-08-31,Development Manager,1
+2025-08-31,Docker,1
+2025-08-31,Fabrication,1
+2025-08-31,Flex,2
+2025-08-31,Front end,3
+2025-08-31,Fullstack Development,1
+2025-08-31,GIT,2
+2025-08-31,Github,1
+2025-08-31,Golang,1
+2025-08-31,HTML,2
+2025-08-31,Hibernate,1
+2025-08-31,Instrumentation,1
+2025-08-31,Integration,1
+2025-08-31,JSON,2
+2025-08-31,Java,3
+2025-08-31,Javascript,12
+2025-08-31,LDAP,1
+2025-08-31,Linux,1
+2025-08-31,Machine learning,2
+2025-08-31,Mern,1
+2025-08-31,MongoDB,1
+2025-08-31,NoSQL,1
+2025-08-31,OOPS,1
+2025-08-31,Open source,1
+2025-08-31,Oracle,1
+2025-08-31,Order management,1
+2025-08-31,PLSQL,1
+2025-08-31,Performance tuning,1
+2025-08-31,Petrochemical,1
+2025-08-31,Pharma,1
+2025-08-31,Postgresql,2
+2025-08-31,Product management,1
+2025-08-31,Python,2
+2025-08-31,RESTful API,1
+2025-08-31,Rest,1
+2025-08-31,SQL,1
+2025-08-31,SQL Server,1
+2025-08-31,SQLite,1
+2025-08-31,Semiconductor,1
+2025-08-31,Shell scripting,1
+2025-08-31,Software design,1
+2025-08-31,Spring,1
+2025-08-31,Spring Boot,1
+2025-08-31,Test cases,1
+2025-08-31,Troubleshooting,1
+2025-08-31,Typescript,1
+2025-08-31,Unix,1
+2025-08-31,Version Control System,1
+2025-08-31,Version control,2
+2025-08-31,Web Application,1
+2025-08-31,Web development,1
+2025-08-31,Webservices,1
+2025-08-31,algorithms,1
+2025-08-31,aws,4
+2025-08-31,backbone.js,1
+2025-08-31,c,1
+2025-08-31,c#,2
+2025-08-31,c++,4
+2025-08-31,cad,1
+2025-08-31,cae,1
+2025-08-31,ci/cd,3
+2025-08-31,continuous integration,5
+2025-08-31,css,10
+2025-08-31,data analysis,1
+2025-08-31,data structures,1
+2025-08-31,data warehousing,1
+2025-08-31,embedded systems,1
+2025-08-31,engineering,1
+2025-08-31,etl process,1
+2025-08-31,fea,1
+2025-08-31,frontend development,3
+2025-08-31,git,1
+2025-08-31,github,1
+2025-08-31,glue,1
+2025-08-31,html,1
+2025-08-31,hydrology,1
+2025-08-31,iconic,1
+2025-08-31,impact analysis,1
+2025-08-31,integration testing,1
+2025-08-31,interpersonal skills,1
+2025-08-31,jQuery,3
+2025-08-31,java,1
+2025-08-31,javascript,3
+2025-08-31,jquery,1
+2025-08-31,kubernetes,4
+2025-08-31,languages,1
+2025-08-31,laravel,2
+2025-08-31,linux,1
+2025-08-31,microsoft,1
+2025-08-31,mis,1
+2025-08-31,mongodb,1
+2025-08-31,object oriented programming,1
+2025-08-31,partitioning,1
+2025-08-31,pfmea,1
+2025-08-31,php,3
+2025-08-31,php programming,1
+2025-08-31,python,5
+2025-08-31,quality assurance,1
+2025-08-31,react.js,2
+2025-08-31,redux,2
+2025-08-31,regulatory reporting,1
+2025-08-31,relational databases,1
+2025-08-31,requisition,1
+2025-08-31,rest,2
+2025-08-31,rhino,1
+2025-08-31,sdlc,2
+2025-08-31,shell scripting,1
+2025-08-31,simulation,1
+2025-08-31,six sigma,1
+2025-08-31,software design,1
+2025-08-31,software engineering,1
+2025-08-31,software testing,2
+2025-08-31,spring,1
+2025-08-31,sql,3
+2025-08-31,sql queries,1
+2025-08-31,ssl,1
+2025-08-31,sybase,1
+2025-08-31,system testing,1
+2025-08-31,unit testing,2
+2025-08-31,vhdl,1
+2025-08-31,visio,2
+2025-08-31,web application,1
+2025-09-01,Automation,1
+2025-09-01,Coding,1
+2025-09-01,Docker,1
+2025-09-01,HTML,1
+2025-09-01,Java,1
+2025-09-01,Javascript,1
+2025-09-01,Kafka,1
+2025-09-01,Kubernetes,1
+2025-09-01,NoSQL,1
 2025-09-01,Node.Js,1
-2025-09-01,Process,1
-2025-09-01,PyTorch,1
-2025-09-01,Python,2
-2025-09-01,Pytorch,1
-2025-09-01,Quality Assurance,1
-2025-09-01,Software,1
-2025-09-01,Software Development,1
-2025-09-01,Software Engineering,1
-2025-09-01,Statistical Modeling,1
-2025-09-01,System Architecture,1
-2025-09-01,Transformer,1
-2025-09-01,advanced analytics,1
-2025-09-01,agile,2
-2025-09-01,agile methodology,1
-2025-09-01,algorithms,2
-2025-09-01,api,2
-2025-09-01,api management,2
-2025-09-01,asp.net core,1
-2025-09-01,automation testing,2
-2025-09-01,aws cloud,1
-2025-09-01,bgp,1
-2025-09-01,c#,2
-2025-09-01,c++,3
-2025-09-01,ci/cd,1
-2025-09-01,cloud services,1
-2025-09-01,continuous integration,2
-2025-09-01,css,7
-2025-09-01,data processing,1
-2025-09-01,data structures,2
-2025-09-01,design principles,1
-2025-09-01,distributed computing,1
-2025-09-01,dns,1
-2025-09-01,documentation,2
-2025-09-01,git,1
-2025-09-01,graphql,2
-2025-09-01,hibernate,2
-2025-09-01,html,1
-2025-09-01,information technology,1
-2025-09-01,ip,1
-2025-09-01,java,2
-2025-09-01,javascript,3
-2025-09-01,jquery,1
-2025-09-01,kubernetes,5
-2025-09-01,light weight architecture,1
-2025-09-01,lsmw,1
-2025-09-01,machine learning,1
-2025-09-01,microservices,1
-2025-09-01,microsoft technologies,1
-2025-09-01,natural language processing,1
-2025-09-01,network security,1
-2025-09-01,nosql databases,1
-2025-09-01,oracle,1
-2025-09-01,plsql,1
-2025-09-01,pyspark,1
-2025-09-01,python,6
-2025-09-01,python development,1
-2025-09-01,react.js,1
-2025-09-01,regression testing,1
-2025-09-01,rest,5
-2025-09-01,rest api design,1
-2025-09-01,rest web api,1
-2025-09-01,sap abap,1
-2025-09-01,sap abap development,1
-2025-09-01,sap hana,1
-2025-09-01,scikit-learn,1
-2025-09-01,semantic,1
-2025-09-01,soa,1
-2025-09-01,software designs,1
-2025-09-01,software development,3
-2025-09-01,software development life cycle,1
-2025-09-01,software development methodologies,1
-2025-09-01,software testing,1
-2025-09-01,sql,2
-2025-09-01,switching,1
-2025-09-01,system design,1
-2025-09-01,system validation,2
-2025-09-01,tcp,1
-2025-09-01,tfs,1
-2025-09-01,tibco spotfire,1
-2025-09-01,troubleshooting,2
-2025-09-01,version control,1
-2025-09-01,web api,1
-2025-09-01,wpf,1
-2025-09-02,Frontend Developer,1
-2025-09-02,Next.js,1
-2025-09-02,OOPS,1
-2025-09-02,Object Oriented Programming,1
-2025-09-02,Postgresql,1
-2025-09-02,Software Architecture Design,1
-2025-09-02,Tailwind CSS,1
-2025-09-02,web applications,1
+2025-09-01,Python,1
+2025-09-01,Redis,1
+2025-09-01,Ruby Rails,1
+2025-09-01,Software design,1
+2025-09-01,TDD,1
+2025-09-01,Testing tools,1
+2025-09-02,Architecture,1
+2025-09-02,CVS,1
+2025-09-02,Career development,1
+2025-09-02,Computer science,1
+2025-09-02,IT services,1
+2025-09-02,IT support,1
+2025-09-02,Javascript,2
+2025-09-02,Manufacturing execution system,1
+2025-09-02,Production control,1
+2025-09-02,Quality standards,1
+2025-09-02,SAN,1
+2025-09-02,SDK,1
+2025-09-02,Supervision,1
+2025-09-02,Ticketing,1
+2025-09-02,Wellness,1
+2025-09-02,algorithms,3
+2025-09-02,application development,1
+2025-09-02,artificial intelligence,1
+2025-09-02,bootstrap,1
+2025-09-02,c,1
+2025-09-02,c#,2
+2025-09-02,c++,3
+2025-09-02,continuous integration,1
+2025-09-02,css,6
+2025-09-02,data lake,1
+2025-09-02,data structures,2
+2025-09-02,engineering,1
+2025-09-02,erp,1
+2025-09-02,etl,1
+2025-09-02,hive,1
+2025-09-02,html,1
+2025-09-02,j2ee,1
+2025-09-02,java,3
+2025-09-02,javascript,2
+2025-09-02,kubernetes,1
+2025-09-02,machine learning,1
+2025-09-02,production,1
+2025-09-02,python,5
+2025-09-02,pytorch,1
+2025-09-02,react.js,1
+2025-09-02,redux,1
+2025-09-02,rest,1
+2025-09-02,schema,1
+2025-09-02,software development,1
+2025-09-02,spring boot,1
+2025-09-02,spring mvc,1
+2025-09-02,sql,1
+2025-09-02,tensorflow,1
+2025-09-02,troubleshooting,1
+2025-09-02,ui development,1
+2025-09-02,vue.js,1
+2025-09-02,web services,1
+2025-09-02,wordpress,1
+2025-09-03,Artificial Intelligence,1
+2025-09-03,Azure Cloud,1
+2025-09-03,Data,1
+2025-09-03,Data Science,1
+2025-09-03,Data Visualization,1
+2025-09-03,Machine Learning Algorithms,1
+2025-09-03,Natural Language Processing,1
+2025-09-03,Tensorflow,1
+2025-09-03,ansible,2
+2025-09-03,c#,1
+2025-09-03,continuous integration,1
+2025-09-03,css,2
+2025-09-03,docker,1
+2025-09-03,html,1
+2025-09-03,itil framework,1
+2025-09-03,javascript,1
+2025-09-03,kubernetes,2
+2025-09-03,linux internals,1
+2025-09-03,networking,1
+2025-09-03,puppet,1
+2025-09-03,python development,1
+2025-09-03,react.js,1
+2025-09-03,redhat openshift,1
+2025-09-03,rest,1
+2025-09-03,software engineering,1
+2025-09-03,system administration,1
+2025-09-03,troubleshooting,2
+2025-09-03,ts,1
+2025-09-04,AWS,1
+2025-09-04,Angular,1
+2025-09-04,Docker,1
+2025-09-04,Github,1
+2025-09-04,Javascript,1
+2025-09-04,MySQL,1
+2025-09-04,Postgresql,1
+2025-09-04,React.Js,1
+2025-09-04,algorithms,1
+2025-09-04,c++,1
+2025-09-04,container,1
+2025-09-04,css,1
+2025-09-04,golang,1
+2025-09-04,kubernetes,1
+2025-09-04,microsoft,1
+2025-09-04,storage,1
+2025-09-06,.net,1
+2025-09-06,.net core,1
+2025-09-06,AWS,1
+2025-09-06,Aws Cloud,1
+2025-09-06,Backend,1
+2025-09-06,Backend Development,1
+2025-09-06,CrewAI,1
+2025-09-06,Development,1
+2025-09-06,Eks,1
+2025-09-06,GenAI,1
+2025-09-06,JavaScript,1
+2025-09-06,LangChain,1
+2025-09-06,LangGraph,1
+2025-09-06,Languages,1
+2025-09-06,MERN Stack Development,1
+2025-09-06,Machine Learning,1
+2025-09-06,Modeling,1
+2025-09-06,Natural Language Processing,1
+2025-09-06,Node,1
+2025-09-06,Node.Js,1
+2025-09-06,Process,1
+2025-09-06,PyTorch,1
+2025-09-06,Python,2
+2025-09-06,Pytorch,1
+2025-09-06,Quality Assurance,1
+2025-09-06,Software,1
+2025-09-06,Software Development,1
+2025-09-06,Software Engineering,1
+2025-09-06,Statistical Modeling,1
+2025-09-06,System Architecture,1
+2025-09-06,Transformer,1
+2025-09-06,advanced analytics,1
+2025-09-06,agile,2
+2025-09-06,agile methodology,1
+2025-09-06,algorithms,2
+2025-09-06,api,2
+2025-09-06,api management,2
+2025-09-06,asp.net core,1
+2025-09-06,automation testing,2
+2025-09-06,aws cloud,1
+2025-09-06,bgp,1
+2025-09-06,c#,2
+2025-09-06,c++,3
+2025-09-06,ci/cd,1
+2025-09-06,cloud services,1
+2025-09-06,continuous integration,2
+2025-09-06,css,7
+2025-09-06,data processing,1
+2025-09-06,data structures,2
+2025-09-06,design principles,1
+2025-09-06,distributed computing,1
+2025-09-06,dns,1
+2025-09-06,documentation,2
+2025-09-06,git,1
+2025-09-06,graphql,2
+2025-09-06,hibernate,2
+2025-09-06,html,1
+2025-09-06,information technology,1
+2025-09-06,ip,1
+2025-09-06,java,2
+2025-09-06,javascript,3
+2025-09-06,jquery,1
+2025-09-06,kubernetes,5
+2025-09-06,light weight architecture,1
+2025-09-06,lsmw,1
+2025-09-06,machine learning,1
+2025-09-06,microservices,1
+2025-09-06,microsoft technologies,1
+2025-09-06,natural language processing,1
+2025-09-06,network security,1
+2025-09-06,nosql databases,1
+2025-09-06,oracle,1
+2025-09-06,plsql,1
+2025-09-06,pyspark,1
+2025-09-06,python,6
+2025-09-06,python development,1
+2025-09-06,react.js,1
+2025-09-06,regression testing,1
+2025-09-06,rest,5
+2025-09-06,rest api design,1
+2025-09-06,rest web api,1
+2025-09-06,sap abap,1
+2025-09-06,sap abap development,1
+2025-09-06,sap hana,1
+2025-09-06,scikit-learn,1
+2025-09-06,semantic,1
+2025-09-06,soa,1
+2025-09-06,software designs,1
+2025-09-06,software development,3
+2025-09-06,software development life cycle,1
+2025-09-06,software development methodologies,1
+2025-09-06,software testing,1
+2025-09-06,sql,2
+2025-09-06,switching,1
+2025-09-06,system design,1
+2025-09-06,system validation,2
+2025-09-06,tcp,1
+2025-09-06,tfs,1
+2025-09-06,tibco spotfire,1
+2025-09-06,troubleshooting,2
+2025-09-06,version control,1
+2025-09-06,web api,1
+2025-09-06,wpf,1
+2025-09-07,Frontend Developer,1
+2025-09-07,Next.js,1
+2025-09-07,OOPS,1
+2025-09-07,Object Oriented Programming,1
+2025-09-07,Postgresql,1
+2025-09-07,Software Architecture Design,1
+2025-09-07,Tailwind CSS,1
+2025-09-07,web applications,1
 13  reviews,3+ weeks ago,1
 13  reviews,3.4,1
 13  reviews,https://www.ambitionbox.com/reviews/supplycopia-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri&cvid=e3b8849a024f45e68a43fe1bdcee8e2e,1

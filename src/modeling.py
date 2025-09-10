@@ -1,3 +1,67 @@
+def analyze_skill_trends(window=4, top_n=5):
+    """Analyze skill demand trends and identify emerging/declining skills."""
+    import pandas as pd
+    df = pd.read_csv('data/skill_demand_dataset.csv')
+    df = df[df['job-post-day'].astype(str).str.match(r'\d{4}-\d{2}-\d{2}')]
+    df['job-post-day'] = pd.to_datetime(df['job-post-day'], format='%Y-%m-%d', errors='coerce')
+    df = df.dropna(subset=['job-post-day'])
+    df['year'] = df['job-post-day'].dt.year
+    df['week'] = df['job-post-day'].dt.isocalendar().week
+    # Aggregate weekly demand for each skill
+    weekly = df.groupby(['skill', 'year', 'week'])['count'].sum().reset_index()
+    # Pivot to get time series for each skill
+    pivot = weekly.pivot_table(index=['year', 'week'], columns='skill', values='count', fill_value=0)
+    # Calculate rolling mean and trend (difference between last and previous window)
+    trend = pivot.rolling(window=window, min_periods=1).mean()
+    last = trend.iloc[-1]
+    prev = trend.iloc[-window] if len(trend) > window else trend.iloc[0]
+    change = last - prev
+    # Identify emerging (top positive change) and declining (top negative change) skills
+    emerging = change.sort_values(ascending=False).head(top_n)
+    declining = change.sort_values().head(top_n)
+    print("Emerging skills:")
+    print(emerging)
+    print("Declining skills:")
+    print(declining)
+    return emerging, declining
+def recommend_skills(user_skills, top_n=5):
+    """Suggest in-demand skills not in user's profile."""
+    import pandas as pd
+    df = pd.read_csv('data/skill_demand_dataset.csv')
+    df = df[df['job-post-day'].astype(str).str.match(r'\d{4}-\d{2}-\d{2}')]
+    df['job-post-day'] = pd.to_datetime(df['job-post-day'], format='%Y-%m-%d', errors='coerce')
+    df = df.dropna(subset=['job-post-day'])
+    recent_year = df['job-post-day'].dt.year.max()
+    df_recent = df[df['job-post-day'].dt.year == recent_year]
+    skill_counts = df_recent.groupby('skill')['count'].sum().sort_values(ascending=False)
+    recommended = [skill for skill in skill_counts.index if skill not in user_skills][:top_n]
+    print(f"Recommended in-demand skills for you: {recommended}")
+    return recommended
+
+def recommend_resources(skills):
+    """Recommend learning resources for trending skills."""
+    # Example: static mapping, can be replaced with API or web search
+    resources = {
+        'Python': 'https://www.learnpython.org/',
+        'Machine learning': 'https://www.coursera.org/learn/machine-learning',
+        'ReactJS': 'https://react.dev/learn',
+        'SQL': 'https://www.sqltutorial.org/',
+        'Data Science': 'https://www.datacamp.com/',
+        'JavaScript': 'https://javascript.info/',
+        'AWS': 'https://aws.amazon.com/training/',
+        'Docker': 'https://docker-curriculum.com/',
+        'Kubernetes': 'https://kubernetes.io/docs/tutorials/',
+        'HTML': 'https://www.w3schools.com/html/'
+    }
+    suggestions = {}
+    for skill in skills:
+        link = resources.get(skill)
+        if not link:
+            # Provide a Google search link for the skill
+            link = f"https://www.google.com/search?q=learn+{skill.replace(' ', '+')}"
+        suggestions[skill] = link
+        print(f"Learn {skill}: {link}")
+    return suggestions
 def predict_skill_demand(model_path, skill, week, year):
     """Predict demand for a given skill, week, and year."""
     import joblib
